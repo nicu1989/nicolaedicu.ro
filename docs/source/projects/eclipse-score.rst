@@ -3,14 +3,14 @@ Eclipse SCORE Open Source Contributions
 
 All-time public contribution data for `nicu1989 <https://github.com/nicu1989>`_
 in the `eclipse-score <https://github.com/eclipse-score>`_ GitHub organization.
-Data is generated from GitHub search. Last updated: 2026-11-29.
+Data is generated from GitHub search. Last updated: 2026-11-30.
 
 Snapshot
 --------
 
 - Authored pull requests: 126.
-- Merged pull requests: 102.
-- Open pull requests at collection time: 2.
+- Merged pull requests: 103.
+- Open pull requests at collection time: 1.
 - Authored issues returned by GitHub search: 51.
 - Public source query: `authored SCORE pull requests <https://github.com/search?q=type%3Apr%20author%3Anicu1989%20org%3Aeclipse-score&type=pullrequests>`_.
 
@@ -70,7 +70,7 @@ Pull Requests by Repository
      - 2
    * - `feo <https://github.com/eclipse-score/feo>`_
      - 1
-     - 0
+     - 1
    * - `baselibs_rust <https://github.com/eclipse-score/baselibs_rust>`_
      - 1
      - 1

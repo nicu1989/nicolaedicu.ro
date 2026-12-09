@@ -3,7 +3,7 @@ Other Open Source Contributions
 
 All-time public contribution data for `nicu1989 <https://github.com/nicu1989>`_
 in organization-owned repositories outside ``eclipse-score`` and ``nrfconnect``.
-Data is generated from GitHub search. Last updated: 2026-12-06.
+Data is generated from GitHub search. Last updated: 2026-12-09.
 
 Snapshot
 --------
@@ -44,7 +44,7 @@ Organizations
      - 1
      - 1
      - 0
-   * - `eclipse-dash <https://github.com/eclipse-dash>`_
+   * - `github <https://github.com/github>`_
      - 0
      - 0
      - 1
@@ -52,7 +52,7 @@ Organizations
      - 0
      - 0
      - 1
-   * - `github <https://github.com/github>`_
+   * - `eclipse-dash <https://github.com/eclipse-dash>`_
      - 0
      - 0
      - 1
